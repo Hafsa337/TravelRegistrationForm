@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission Form</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename= 'css/style.css')}}">  
+</head>
+<body>
+    <h1>Book  your seat now!</h1>
+    <form action= "/submit" method= "POST">
+    
+    <label for="name">Name:<input id= "name" name= "name" type="text" placeholder= "Enter name" required></label>
+    <br>
+    <label for="f-name">Father Name:<input id="f-name" name="f-name" type="text" placeholder= "Father name" required></label>
+    <br>
+    <label for="cnic">CNIC:<input id= "cnic" name="cnic" type="text" placeholder="Enter CNIC" minlength="13" maxlength="13" pattern="[0-9]{13}" title="Enter valid cnic" required></label>
+    <br>
+    <label for="leaving-city">Leaving City:<input id= "leaving-city" type="text" name="from" placeholder="From (City/Town)" required></label>
+    <br>
+    <label for="destination">Destination:<input id="destination" type="text" name="to" placeholder= "To (City/Town)" required></label>
+    <br>
+    <label for="contact">Mobile No:<input id= "contact" name= "phone" type="tel" placeholder= "+92 xxx xxxxxxx" pattern="\+92[0-9]{10}" title="Enter pakistani number" required></label>
+    <br>
+
+    <button type="Submit">Sign UP</button>
+    <script src= "{{url_for('static', filename= 'js/script.js')}}"></script>
+    </form>
+</body>
+</html>

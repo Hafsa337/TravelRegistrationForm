@@ -1,0 +1,43 @@
+input{
+    border: 2px solid darkgreen;
+    background-color: rgb(196, 239, 188);
+    margin-top: 50px;
+}
+body{
+    background-color: aquamarine;
+
+}
+form{
+    border: 5px solid rgb(1, 63, 1);
+    border-radius: 50px, 50px;
+    width: 50vh;
+    height: 70vh;
+    margin-left: 35vw;
+}
+label{
+    margin-left: 50px;
+}
+
+button{
+    background-color: antiquewhite;
+    border: 3px darkgreen;
+    height: 50px;
+    margin-left:10vw;
+    color: green;
+    margin-top: 2.5vh;
+}
+button:hover{
+    background-color: green;
+    color: antiquewhite;
+}
+h1{
+text-align: center;
+color: darkgreen;
+}
+p{
+    color: darkgreen;
+    font-size: large;
+    font-style: italic;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+}

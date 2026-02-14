@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travelers Data</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background-color: #4CAF50;
+            color: white;
+        }
+        tr:hover {
+            background-color: #f5f5f5;
+        }
+        .no-data {
+            text-align: center;
+            color: #666;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <h1>Travelers Database</h1>
+    {% if travelers %}
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Father's Name</th>
+                    <th>CNIC</th>
+                    <th>Phone</th>
+                    <th>Leaving City</th>
+                    <th>Destination</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for traveler in travelers %}
+                    <tr>
+                        <td>{{ traveler[0] }}</td>
+                        <td>{{ traveler[1] }}</td>
+                        <td>{{ traveler[2] }}</td>
+                        <td>{{ traveler[3] }}</td>
+                        <td>{{ traveler[4] }}</td>
+                        <td>{{ traveler[5] }}</td>
+                        <td>{{ traveler[6] }}</td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    {% else %}
+        <p class="no-data">No travelers data available.</p>
+    {% endif %}
+</body>
+</html>
